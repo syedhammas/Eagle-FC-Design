@@ -66,7 +66,7 @@ export default function Navbar() {
 
 
                 {/* Search Icon */}
-                <button className="ml-auto text-white flex items-end justify-end text-2xl z-20 block lg:hidden">
+                <button className="ml-auto text-white flex items-end justify-end text-2xl z-20  lg:hidden">
                     <FiSearch />
                 </button>
 
